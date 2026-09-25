@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.kayuke.cn/sitemap.xml
